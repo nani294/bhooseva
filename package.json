@@ -4,7 +4,7 @@
   "private": true,
   "description": "BhoomiSeva - Vercel deployment root (frontend static + /api function)",
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "dependencies": {
     "@vercel/functions": "^2.0.0",
